@@ -1,0 +1,8 @@
+{
+  "name": "Cosmos Intel",
+  "description": "A high-fidelity space exploration dashboard powered by Gemini 3 with Search Grounding for real-time mission updates, technical deep-dives, and verified cosmic insights.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
